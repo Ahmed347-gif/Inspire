@@ -84,7 +84,7 @@ if(bookingForm) {
         }
 
         
-        const waNumber = "01032920995"; 
+        const waNumber = "+201032920995"; 
         const message = `Hello Inspire, I want to book a workspace.\n\nName: ${name}\nPhone: ${phone}\nInterested In: ${type}\n\nPlease let me know the availability.`;
         const encodedMessage = encodeURIComponent(message);
         
